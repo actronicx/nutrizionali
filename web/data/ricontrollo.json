@@ -1,5 +1,5 @@
 {
- "data": "2026-12-07",
+ "data": "2026-12-14",
  "esiti": [
   {
    "chiave": "E-100-sideral-med",
@@ -59,7 +59,7 @@
    "chiave": "E-11237-mioamin-effe",
    "prodotto": "MIOAMIN EFFE",
    "fonte": "https://dmffoodar.it/prodotto/mioamin-effe-2/",
-   "stato": "ok"
+   "stato": "citazione non più presente"
   },
   {
    "chiave": "E-11281-xphe-minis",
@@ -143,7 +143,7 @@
    "chiave": "E-13390-am-plus",
    "prodotto": "AM PLUS",
    "fonte": "https://dmffoodar.it/prodotto/am-plus-2/",
-   "stato": "ok"
+   "stato": "citazione non più presente"
   },
   {
    "chiave": "E-135-fresubin-2-kcal-creme-gusti-cappuccino-fragola-d",
@@ -209,7 +209,7 @@
    "chiave": "E-14824-delical-cereales-instant-vari-gusti",
    "prodotto": "DELICAL CEREALES INSTANT VARI GUSTI",
    "fonte": "https://dmffoodar.it/prodotto/delical-cereales-instant/",
-   "stato": "ok"
+   "stato": "citazione non più presente"
   },
   {
    "chiave": "E-149-loprofin-farina",
@@ -287,7 +287,7 @@
    "chiave": "E-159-ulk-bcaa",
    "prodotto": "ULK BCAA",
    "fonte": "https://dmffoodar.it/prodotto/ulk-bcaa/",
-   "stato": "ok"
+   "stato": "citazione non più presente"
   },
   {
    "chiave": "E-16057-resource-aqua-gelificata",
@@ -335,7 +335,7 @@
    "chiave": "E-16780-am-gel-cup-vari-gusti",
    "prodotto": "AM GEL CUP VARI GUSTI",
    "fonte": "https://dmffoodar.it/prodotto/am-gel-cup-zucchero/",
-   "stato": "ok"
+   "stato": "citazione non più presente"
   },
   {
    "chiave": "E-16793-amino-ther-pro",
@@ -377,7 +377,7 @@
    "chiave": "E-17293-delical-creme-dessert-hp-hc-vari-gusti",
    "prodotto": "DELICAL CREME DESSERT HP-HC VARI GUSTI",
    "fonte": "https://dmffoodar.it/prodotto/delical-creme/",
-   "stato": "ok"
+   "stato": "citazione non più presente"
   },
   {
    "chiave": "E-173-xp-maxamum-gusto-neutro",
@@ -395,7 +395,7 @@
    "chiave": "E-18116-mioamin-silver",
    "prodotto": "MIOAMIN Silver",
    "fonte": "https://dmffoodar.it/prodotto/mioamin-silver/",
-   "stato": "ok"
+   "stato": "citazione non più presente"
   },
   {
    "chiave": "E-183-xmet-xcys-maxamaid",
@@ -917,7 +917,7 @@
    "chiave": "E-19774-glutred",
    "prodotto": "GLUTRED",
    "fonte": "https://errekappa.it/prodotti/glutred/",
-   "stato": "ok"
+   "stato": "citazione non più presente"
   },
   {
    "chiave": "E-19779-sarcobase",
@@ -1061,7 +1061,7 @@
    "chiave": "E-19815-aminotrofic-hde",
    "prodotto": "AMINOTROFIC HDE",
    "fonte": "https://errekappa.it/prodotti/aminotrofic-hde/",
-   "stato": "ok"
+   "stato": "citazione non più presente"
   },
   {
    "chiave": "E-19818-novalac-aminova",
@@ -1529,7 +1529,7 @@
    "chiave": "E-20246-mioamin-g-vari-gusti",
    "prodotto": "MIOAMIN G VARI GUSTI",
    "fonte": "https://dmffoodar.it/prodotto/mioamin-g/",
-   "stato": "ok"
+   "stato": "citazione non più presente"
   },
   {
    "chiave": "E-20247-dysphameal-menu-arancio",
@@ -1589,7 +1589,7 @@
    "chiave": "E-20266-thick-n-instant",
    "prodotto": "THICK-N INSTANT",
    "fonte": "https://errekappa.it/prodotti/thick-n-instant/",
-   "stato": "ok"
+   "stato": "citazione non più presente"
   },
   {
    "chiave": "E-20270-diaba-plus-advanced",
@@ -1751,7 +1751,7 @@
    "chiave": "E-211-ulk-mici",
    "prodotto": "ULK mici",
    "fonte": "https://dmffoodar.it/prodotto/ulk-mici/",
-   "stato": "ok"
+   "stato": "citazione non più presente"
   },
   {
    "chiave": "E-2111-scandishake-vari-gusti",
@@ -1961,7 +1961,7 @@
    "chiave": "E-29-ulk-db-gusto-cacao-ulk-db-gusto-neutro",
    "prodotto": "ULK DB Gusto cacao ULK DB Gusto neutro",
    "fonte": "https://dmffoodar.it/prodotto/ulk-db/",
-   "stato": "ok"
+   "stato": "citazione non più presente"
   },
   {
    "chiave": "E-2929-resource-thicken-up",
@@ -1991,7 +1991,7 @@
    "chiave": "E-30-ulk-db-gusto-vaniglia",
    "prodotto": "ULK DB Gusto vaniglia",
    "fonte": "https://dmffoodar.it/prodotto/ulk-db/",
-   "stato": "ok"
+   "stato": "citazione non più presente"
   },
   {
    "chiave": "E-3074-loprofin-panfette",
@@ -2003,7 +2003,7 @@
    "chiave": "E-309-hydroxiram",
    "prodotto": "HYDROXIRAM",
    "fonte": "https://errekappa.it/prodotti/hydroxiram/",
-   "stato": "ok"
+   "stato": "citazione non più presente"
   },
   {
    "chiave": "E-3093-prother",
@@ -2063,7 +2063,7 @@
    "chiave": "E-3881-delical-creme-dessert-hp-hc-la-floridine-vari-gu",
    "prodotto": "DELICAL CREME DESSERT HP HC LA FLORIDINE VARI GUSTI",
    "fonte": "https://dmffoodar.it/prodotto/delical-la-floridine/",
-   "stato": "ok"
+   "stato": "citazione non più presente"
   },
   {
    "chiave": "E-3907-bical",
@@ -2129,7 +2129,7 @@
    "chiave": "E-53-delical-creme-dessert-hp-hc-la-floridine-gusto-c",
    "prodotto": "DELICAL CREME DESSERT HP HC LA FLORIDINE GUSTO CIOCCOLATO",
    "fonte": "https://dmffoodar.it/prodotto/delical-la-floridine/",
-   "stato": "ok"
+   "stato": "citazione non più presente"
   },
   {
    "chiave": "E-55-aminoglutam-gel",
@@ -2147,7 +2147,7 @@
    "chiave": "E-5558-dha-richoil-emulsione-concentrata",
    "prodotto": "DHA RICHOIL EMULSIONE CONCENTRATA",
    "fonte": "https://dmffoodar.it/prodotto/dha-richoil-emulsione-concentrata/",
-   "stato": "ok"
+   "stato": "citazione non più presente"
   },
   {
    "chiave": "E-5577-medigel",
@@ -2165,7 +2165,7 @@
    "chiave": "E-56-aminotrofic-ne",
    "prodotto": "AMINOTROFIC NE",
    "fonte": "https://errekappa.it/prodotti/aminotrofic-ne/",
-   "stato": "ok"
+   "stato": "citazione non più presente"
   },
   {
    "chiave": "E-5676-resource-hp-hc",
@@ -2177,7 +2177,7 @@
    "chiave": "E-57-aminotrofic-gel",
    "prodotto": "Aminotrofic gel",
    "fonte": "https://errekappa.it/prodotti/aminotrofic-gel/",
-   "stato": "ok"
+   "stato": "citazione non più presente"
   },
   {
    "chiave": "E-5794-abound-gusto-arancia",
@@ -2297,7 +2297,7 @@
    "chiave": "E-7256-acquagel-polvere-vari-gusti",
    "prodotto": "ACQUAGEL POLVERE VARI GUSTI",
    "fonte": "https://dmffoodar.it/prodotto/acquagel-polvere/",
-   "stato": "ok"
+   "stato": "citazione non più presente"
   },
   {
    "chiave": "E-743-isosource-standard",
@@ -2369,7 +2369,7 @@
    "chiave": "E-8883-am-plus-clear",
    "prodotto": "AM PLUS CLEAR",
    "fonte": "https://dmffoodar.it/prodotto/am-plus-clear-2/",
-   "stato": "ok"
+   "stato": "citazione non più presente"
   },
   {
    "chiave": "E-8952-cremeline-senza-lattosio-caramello",
